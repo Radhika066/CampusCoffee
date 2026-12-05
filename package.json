@@ -1,10 +1,14 @@
+
 {
-  "name": "chatgptframwork",
+  "name": "campuscoffee",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {},
-  "keywords": [],
+  "description": "Playwright Automation Framework using TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report"
+  },
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^18.0.10"
